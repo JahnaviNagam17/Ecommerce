@@ -1,0 +1,539 @@
+.navbar{
+  height:80px;
+
+}
+@media (max-width: 991.98px) {
+    .form-control, .btn {
+        margin-top: 10px; 
+        margin-bottom: 10px;
+    }
+}
+.form-control{
+  height: 50px;
+  line-height: 50px;
+  margin-top: 20px;
+}
+.btn{
+ 
+  margin-top: 30px;
+  
+ 
+}
+
+
+.carousel-item {
+        padding: 100px 100px;
+}
+@media (max-width: 991.98px) {
+   
+    .carousel-item .container.d-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+    .carousel-item .container.d-flex .ms-5 {
+        margin-left: 0 !important; 
+    }
+    .carousel-item {
+        padding: 50px 20px;
+    }
+    .carousel-item img {
+        width: 300px; 
+        margin-bottom: 20px;
+    }
+    .title-big {
+        font-size: 40px;
+    }
+    .title-yellow {
+        font-size: 35px;
+    }
+    .descr {
+        width: 100%; 
+        font-size: 16px;
+    }
+}
+
+.carousel-item img {
+        width: 420px;
+}
+
+.title-big {
+    font-size: 60px;
+    font-weight: 700;
+}
+
+.title-yellow {
+    font-size: 55px;
+    font-weight: bold;
+    color:rgb(181, 61, 17);
+}
+
+.descr {
+    width: 80%;
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.btn-buy {
+    background: rgb(181, 61, 17);
+    color: black;
+    padding: 10px 25px;
+    border: none;
+}
+
+.btn-read {
+    background:black;
+    color:rgb(181, 61, 17);
+    padding: 10px 25px;
+    border: none;
+}
+.btn-read:hover {
+    background-color:#5a6268;
+
+
+}
+
+.carousel-custom-controls {
+  display: flex;
+  gap: 15px;
+  position: absolute;
+  top: 85%;     
+  left: 2%;     
+  z-index: 20;
+}
+
+.carousel-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;     
+  border: none;
+  background-color: #6c757d; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+.carousel-btn:hover {
+  background-color: #5a6268;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);
+}
+.page{
+  height: 100vh;
+  display: grid;
+  justify-content: center; 
+  align-items: center;  
+
+}
+
+.about-section {
+  padding: 50px 0;
+}
+
+.about-img {
+  max-width: 300px;
+}
+
+.about-text {
+  max-width: 600px;
+  margin: 0 auto;   
+  line-height: 1.6;
+  margin-bottom: 70px;
+  
+}
+.about{
+  margin-bottom: 70px;
+  font-size: 70px;
+  color: rgb(181, 61, 17);
+}
+@media (max-width: 767.98px) {
+    .about {
+        font-size: 40px; 
+        margin-bottom: 30px;
+    }
+    .image {
+        max-width: 100%; 
+        height: auto;
+    }
+    .about-text {
+        padding: 0 10px;
+    }
+}
+.image{
+  margin-bottom: 50px;
+  
+}
+.latest{
+  margin-bottom: 10px;
+  color:rgb(181, 61, 17)
+}
+.lat{
+  margin-top: 40px;
+}
+.cards{
+  display: flex;
+  gap:30px;
+  margin-left: 60px;
+  margin-right: 60px;
+  margin-top: 60px;
+  margin-bottom: 20px;
+  
+}
+.card{
+    outline: 3px dotted black;
+    gap:10px;
+    width: 300px;
+    height: 550px;
+    /* margin-left: 5px;
+    margin-right: 5px;
+    margin-top: 5px;
+    margin-bottom: 5px; */
+   
+}
+@media (max-width: 1200px) {
+    /* Allows 3 cards per row on wider screens */
+    .card {
+        width: calc(33.333% - 20px); /* 3 cards per row with gap consideration */
+        min-width: 300px; /* Ensure minimum size */
+    }
+}
+
+@media (max-width: 991.98px) {
+    /* Allows 2 cards per row on tablet screens */
+    .card {
+        width: calc(50% - 15px); /* 2 cards per row with gap consideration */
+        min-width: 300px; 
+    }
+    .cards {
+        padding: 20px 10px;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 640px) {
+    /* Stacks cards vertically on small mobile screens */
+    .card {
+        width: 100%; 
+        max-width: 350px; /* Cap width for very narrow screens */
+        margin: 0 auto;
+    }
+    .cards {
+        gap: 30px;
+    }
+}
+.btns{
+  align-items: center;
+}
+.card-title{
+  color: rgb(181, 61, 17);
+}
+.buy{
+  margin-bottom: 20px;
+  margin-top: 5px;
+}
+.btn-re{
+  color: white;
+  background-color: black;
+  padding: 10px 25px;
+  border: none;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+.btn-re:hover{
+  background-color: rgb(181, 61, 17);
+}
+.card-text{
+  margin: 0%;
+}
+.down{
+  margin-left: 30px;
+}
+
+.apple{
+  width: 90px;
+}
+
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: white; /* Light background */
+    padding-top: 20px;
+}
+
+.testimonial_section {
+    padding: 50px 0;
+}
+
+/* Testimonial Title Styling */
+.about_taital {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Carousel Content Styling */
+#testimonialCarousel {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+}
+
+.testimonial_main {
+    padding: 40px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.client_main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    gap: 20px;
+}
+
+.client_img {
+    width: 250px;
+    height: 250px;
+    border-radius: 5%;
+    
+    border: 4px solid #f8f8f8; /* Light border around image */
+}
+
+.magna_text {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #333;
+    margin: 0;
+    text-align: left;
+}
+
+.consectetur_text {
+    font-size: 1rem;
+    color: rgb(181, 61, 17); /* Yellow/Orange color used in image */
+    margin: 0;
+    text-align: left;
+}
+
+.ipsum_text {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #555;
+    max-width: 600px;
+    margin: 20px auto 0 auto;
+}
+
+/* Custom Arrow Styling (Matching the yellow squares in the image) */
+.carousel-control-prev,
+.carousel-control-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 50px; /* Square width */
+    height: 50px; /* Square height */
+    background-color: rgb(181, 61, 17); /* Yellow background */
+    border-radius: 8px; /* Rounded corners */
+    opacity: 1; /* Always visible */
+}
+
+.carousel-control-prev {
+    left: -10px; /* Position to the left of the carousel area */
+}
+
+.carousel-control-next {
+    right: -10px; /* Position to the right of the carousel area */
+}
+
+.custom-carousel-arrow {
+    font-size: 2.5rem; /* Large arrow size */
+    color: white; /* White arrow color */
+    line-height: 1;
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 992px) {
+    .carousel-control-prev { left: 0; }
+    .carousel-control-next { right: 0; }
+}
+
+@media (max-width: 768px) {
+    .client_main {
+        flex-direction: column;
+        text-align: center;
+    }
+    .magna_text, .consectetur_text {
+        text-align: center;
+    }
+    .testimonial_main {
+        padding: 20px;
+    }
+    .carousel-control-prev,
+    .carousel-control-next {
+        top: auto;
+        bottom: -70px; /* Move controls to the bottom on mobile */
+        transform: none;
+        z-index: 10;
+    }
+    .carousel-control-prev {
+        left: 30%;
+    }
+    .carousel-control-next {
+        right: 30%;
+            }
+}
+.contact-content {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color:#737d86; /* White background for the form/map area */
+}
+
+.contact-form-container {
+    flex: 1; /* Takes up equal space as the map */
+    padding-right: 40px;
+}
+
+.map-container {
+    flex: 1; /* Takes up equal space as the form */
+    overflow: hidden; /* Ensures the map doesn't overflow */
+    position: relative;
+}
+
+/* Form Styling */
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"],
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    box-sizing: border-box; /* Includes padding in the element's total width and height */
+    font-size: 1em;
+    /* Remove default focus outline and replace with a custom one */
+    outline: none; 
+}
+.contact-form{
+    text-align: center;
+}
+.contact-form textarea {
+    resize: vertical;
+}
+
+.send-button {
+    background-color:rgb(181, 61, 17); /* Yellow color from the image */
+    color: #000;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.send-button:hover {
+    background-color:grey;
+}
+
+
+
+
+
+/* Footer Styling */
+.main-footer {
+    background-color: #222; /* Dark background */
+    color: #fff;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto; /* Center the footer content */
+}
+
+.footer-column {
+    flex: 1;
+    padding: 0 20px;
+}
+
+.footer-column h3 {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    /* Use 'Poppins' for consistency if desired */
+    font-family: 'Poppins', sans-serif; 
+}
+
+.contact-info p,
+.social-links p {
+    margin: 10px 0;
+    font-size: 1em;
+}
+
+/* Newsletter Form */
+.newsletter-form input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+.subscribe-button {
+    background-color: rgb(181, 61, 17); /* Yellow color */
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: background-color 0.3s;
+}
+
+.subscribe-button:hover {
+    background-color:grey;
+}
+
+/* Optional: Media Queries for Responsiveness */
+@media (max-width: 768px) {
+    .contact-content {
+        flex-direction: column; /* Stacks the form and map vertically */
+    }
+
+    .contact-form-container {
+        padding-right: 0;
+        margin-bottom: 40px;
+    }
+
+    .main-footer {
+        flex-direction: column; /* Stacks footer columns vertically */
+        text-align: center;
+    }
+
+    .footer-column {
+        padding: 20px 0;
+    }
+    
+    .newsletter-form input[type="email"] {
+        width: 80%;
+    }
+}

@@ -1,0 +1,5 @@
+# This project uses only front-end technologies.
+HTML
+CSS
+Bootstrap 5.3.3 (CDN)
+Font Awesome 6.5.2 (CDN)
